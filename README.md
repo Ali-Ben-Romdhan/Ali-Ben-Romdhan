@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hi, I'm Ali Benromdhane
 
-<!--
-**Ali-Ben-Romdhan/Ali-Ben-Romdhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Technical Product Manager** | 💻 **Backend Developer** | ☸️ **Cloud-Native Systems** 
 
-Here are some ideas to get you started:
+![Profile views](https://komarev.com/ghpvc/?username=AlibenRomdhane&color=00b4d8)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🎯 About Me
+
+I'm a **Technical Product Manager** who bridges the gap between engineering and business. With hands-on backend development experience in **Go** and deep expertise in **cloud-native infrastructure** (Kubernetes, Docker, Istio, Prometheus), I bring a unique perspective to product leadership.
+
+My journey from backend developer to product manager gives me a **technical foundation that most PMs lack**. I can:
+- 🔍 Review Go code with the engineering team
+- ⚙️ Design Kubernetes deployments and infrastructure
+- 📈 Debug Prometheus metrics and observability solutions
+- 💼 Present ROI projections to executives
+- 🚀 Ship solutions that actually work in production
+
+This technical depth helps me make better product decisions, earn engineering trust, and deliver solutions that scale.
+
+---
+
+## 🛠️ Tech Stack
+
+**Backend Development:**  
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-FF6B6B?style=for-the-badge&logoColor=white)
+
+**Infrastructure & DevOps:**  
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Istio](https://img.shields.io/badge/Istio-466BB0?style=for-the-badge&logo=istio&logoColor=white)
+
+**Monitoring & Observability:**  
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F2CC0C?style=for-the-badge&logo=grafana&logoColor=black)
+
+**Databases:**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Product & Tools:**  
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Scrum/Agile](https://img.shields.io/badge/Scrum%2FAgile-61DAFB?style=for-the-badge&logoColor=white)
+![PMP](https://img.shields.io/badge/PMP®-1565C0?style=for-the-badge&logoColor=white)
+
