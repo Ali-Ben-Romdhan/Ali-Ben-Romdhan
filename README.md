@@ -47,3 +47,8 @@ This technical depth helps me make better product decisions, earn engineering tr
 ![Scrum/Agile](https://img.shields.io/badge/Scrum%2FAgile-61DAFB?style=for-the-badge&logoColor=white)
 ![PMP](https://img.shields.io/badge/PMP®-1565C0?style=for-the-badge&logoColor=white)
 
+## Connect
+ 
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alibenromdhane.bnr@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-ben-romdhane/)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Ali_BenRomdhane)
